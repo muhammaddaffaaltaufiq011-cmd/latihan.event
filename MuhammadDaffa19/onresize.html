@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onresize</title>
+</head>
+<body onresize="myFunction()">
+    <p>ubah ukuran browser dengan ctrl +  dan memperkecil dengan ctrl - atau scroll mouse.</p>
+
+<p id="print"></p>
+
+<script>
+function myFunction() {
+  let w = window.outerWidth; // lebar browser
+  let h = window.outerHeight; // tinggi browser
+  let txt = "Window size: width=" + w + ", height=" + h; // 
+  document.getElementById("print").innerHTML = txt; // print text atas
+}
+</script>
+
+</body>
+</html>

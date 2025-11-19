@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ondbliclick</title>
+</head>
+<body>
+    <h1>HTML DOM Events</h1>
+<h2>The ondblclick Event</h2>
+
+<p ondblclick="myFunction()">Double-click this paragraph to trigger a function.</p>
+
+<p id="print"></p>
+
+<script>
+function myFunction() {
+  document.getElementById("print").innerHTML += "Double text";
+}
+</script>
+
+</body>
+</html>
